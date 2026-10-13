@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Jaydee DeJesus | UX Designer</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600&display=swap">
+<style>
+:root{color-scheme:light;--bg:#f5f5f5;--ink:17,17,17;--panel:#fff;--line:rgba(0,0,0,.08);--ov:rgba(255,255,255,.35);--gut:24px;
+box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+html{scroll-behavior:smooth;scroll-padding-top:env(safe-area-inset-top,0px)}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:rgb(var(--ink));font:400 16px/1.35 "Helvetica Neue",Helvetica,Arial,sans-serif;-webkit-font-smoothing:antialiased}
+a{color:inherit;text-decoration:none}
+.i80{color:rgba(var(--ink),.8)}.i55{color:rgba(var(--ink),.55)}.i45{color:rgba(var(--ink),.45)}.i25{color:rgba(var(--ink),.25)}
+.shell{display:grid;grid-template-columns:repeat(12,1fr);column-gap:var(--gut);max-width:1440px;margin:0 auto;padding:0 32px}
+aside{grid-column:1/3;position:sticky;top:0;align-self:start;height:100dvh;padding-top:24px}
+aside .name{display:block;color:rgba(var(--ink),.45)}
+nav.side{display:flex;flex-direction:column;gap:12px;margin-top:96px}
+nav.side a{color:rgba(var(--ink),.4);transition:color .2s;line-height:1}
+nav.side a:hover,nav.side a.on{color:rgb(var(--ink))}
+.theme{position:absolute;right:0;top:24px;background:none;border:0;color:rgba(var(--ink),.4);font:inherit;cursor:pointer;padding:0}
+.theme:hover{color:rgb(var(--ink))}
+main{grid-column:3/11;padding-top:96px;padding-bottom:40px;min-width:0}
+.mobilebar{display:none}
+h1.hero{font-family:"Cormorant Garamond",Garamond,Georgia,serif;font-weight:500;font-size:clamp(42px,6.4vw,88px);line-height:.98;letter-spacing:-.025em;margin:0}
+.meta{display:grid;grid-template-columns:repeat(8,1fr);column-gap:var(--gut);row-gap:32px;padding:40px 0 48px}
+.meta p{margin:0}.meta .b{grid-column:span 4;max-width:384px}
+.meta a{border-bottom:1px solid rgba(var(--ink),.2)}
+.meta a:hover{border-color:rgb(var(--ink))}
+/* hero visual */
+.stage{position:relative;aspect-ratio:16/9;border-radius:6px;overflow:hidden;background:#0e0e12;box-shadow:inset 0 0 0 1px var(--line);margin-bottom:var(--gut);cursor:crosshair;isolation:isolate}
+.stage canvas{position:absolute;inset:0;width:100%;height:100%;filter:blur(38px) saturate(1.25)}
+.grain{position:absolute;inset:0;background:radial-gradient(rgba(255,255,255,.12) 1px,transparent 1.2px) 0 0/22px 22px;mix-blend-mode:overlay;opacity:.6}
+.layer{position:absolute;inset:0;display:grid;place-items:center;perspective:1100px}
+.dev{position:relative;width:min(74%,560px);aspect-ratio:16/10;transform-style:preserve-3d;transition:transform .15s ease-out}
+.card{position:absolute;background:rgba(255,255,255,.88);backdrop-filter:blur(12px);border-radius:12px;padding:14px;box-shadow:0 20px 50px rgba(0,0,0,.28);color:#111;font:12px/1.3 system-ui,-apple-system,"Helvetica Neue",Arial,sans-serif}
+.card.c1{inset:0 22% 14% 0;transform:translateZ(20px)}
+.card.c2{right:0;top:14%;width:34%;transform:translateZ(80px)}
+.card.c3{left:8%;bottom:0;width:46%;transform:translateZ(130px);background:#111;color:#fff}
+.bar{height:8px;border-radius:4px;background:rgba(0,0,0,.12);margin:7px 0}.c3 .bar{background:rgba(255,255,255,.2)}
+.bar.s{width:60%}.bar.m{width:80%}
+.pill{display:inline-block;padding:4px 9px;border-radius:99px;background:#111;color:#fff;font-size:11px;margin-top:6px}
+.c3 .pill{background:#fff;color:#111}
+.dot{width:26px;height:26px;border-radius:50%;background:linear-gradient(135deg,#E98D34,#D0A8D8)}
+.hint{position:absolute;left:16px;bottom:14px;color:rgba(255,255,255,.7);font-size:13px;z-index:3}
+.cap{position:absolute;right:16px;bottom:14px;color:rgba(255,255,255,.7);font-size:13px;z-index:3}
+/* grid */
+.work{display:grid;grid-template-columns:1fr 1fr;gap:32px var(--gut);margin-top:56px}
+.col{display:contents}
+.work{align-items:start}
+.col:nth-child(1) .proj:nth-child(1){order:1}.col:nth-child(2) .proj:nth-child(1){order:2}
+.col:nth-child(1) .proj:nth-child(2){order:3}.col:nth-child(2) .proj:nth-child(2){order:4}
+.col:nth-child(1) .proj:nth-child(3){order:5}.col:nth-child(2) .proj:nth-child(3){order:6}
+.proj{display:block}
+.thumb{position:relative;aspect-ratio:1/1;border-radius:4px;overflow:hidden;box-shadow:inset 0 0 0 1px var(--line);display:grid;place-items:center}
+.thumb::after{content:"";position:absolute;inset:0;background:transparent;transition:background .3s}
+.proj:hover .thumb::after{background:var(--ov)}
+.thumb .ui{transition:transform .5s cubic-bezier(.2,.7,.2,1)}
+.proj:hover .ui{transform:translateY(-6px) scale(1.03)}
+.ui{width:62%;background:rgba(255,255,255,.85);border-radius:10px;padding:12px;box-shadow:0 14px 34px rgba(0,0,0,.14)}
+.ui i{display:block;height:7px;border-radius:4px;background:rgba(0,0,0,.14);margin:6px 0}
+.ui i.k{width:40%;background:rgba(0,0,0,.7)}.ui i.m{width:75%}.ui i.s{width:55%}
+.ui b{display:inline-block;width:28px;height:28px;border-radius:50%;margin-right:4px;background:var(--c)}
+.thumb{container-type:inline-size}
+.shot{font-size:3.1cqw;width:78%;background:#fff;color:#111;border-radius:.9em;box-shadow:0 1.4em 3.4em rgba(0,0,0,.18);overflow:hidden;font-family:"Helvetica Neue",Helvetica,Arial,sans-serif;line-height:1.3;transition:transform .5s cubic-bezier(.2,.7,.2,1)}
+.proj:hover .shot{transform:translateY(-6px) scale(1.03)}
+.shot .sh{display:flex;align-items:center;gap:.5em;padding:.9em 1.1em;border-bottom:1px solid rgba(0,0,0,.08)}.shot .sh i{width:.7em;height:.7em;border-radius:50%;background:#ddd}.shot .sh span{margin-left:.6em;font-weight:600;font-size:1.05em}
+.shot .sb{padding:1.1em;display:flex;flex-direction:column;gap:.8em}.shot .m{padding:.8em 1em;border-radius:1em;max-width:86%}.shot .u{align-self:flex-end;background:#111;color:#fff;border-bottom-right-radius:.3em}.shot .a{background:#f1efec;border-bottom-left-radius:.3em}
+.shot .ch{display:flex;align-items:flex-end;gap:.5em;height:5.5em;margin:.8em 0 .5em}.shot .ch b{flex:1;border-radius:.3em .3em 0 0;background:#E98D34}.shot .ch b:nth-child(2n){background:#D0A8D8}.shot small{color:#777;font-size:.9em}
+.shot .in{margin:0 1.1em 1.1em;padding:.8em 1em;border-radius:99px;box-shadow:inset 0 0 0 1px rgba(0,0,0,.12);color:#999;display:flex;justify-content:space-between;align-items:center}.shot .in span{width:1.8em;height:1.8em;border-radius:50%;background:#111}
+.shot .fl{display:flex;gap:.5em;padding:.9em 1.1em 0}.shot .fl em{font-style:normal;padding:.35em .9em;border-radius:99px;box-shadow:inset 0 0 0 1px rgba(0,0,0,.14);font-size:.9em;color:#555}.shot .fl em.on{background:#111;color:#fff;box-shadow:none}.shot .pg{display:grid;grid-template-columns:repeat(3,1fr);gap:.8em;padding:1.1em}.shot .pc{border-radius:.7em;background:#f1efec;padding:.6em}.shot .pc i{display:block;aspect-ratio:1/1;border-radius:.5em;background:linear-gradient(135deg,var(--a),var(--b))}.shot .pc p{margin:.6em 0 0;font-weight:600;font-size:.9em}.shot .pc small{color:#777}
+.shot.sl{width:42%;padding:.9em}.shot .lb{display:flex;align-items:center;gap:.7em;padding:.6em .7em;border-radius:.5em;background:linear-gradient(90deg,#1A316E,#2b4a9c);color:#fff;margin-bottom:.8em}.shot .lb b{font-size:2em;font-weight:600;line-height:1}.shot .lb span{font-size:.8em;flex:1;line-height:1.25}.shot .lb em{font-style:normal;font-size:.75em;padding:.25em .6em;border-radius:99px;background:rgba(255,255,255,.2)}.shot .cv{aspect-ratio:2/3;border-radius:.4em;background:radial-gradient(circle at 70% 32%,#f3c08a 0 17%,transparent 18%),conic-gradient(from 200deg at 30% 80%,#E98D34,#D0A8D8,#7AAEE9,#E98D34);position:relative;overflow:hidden}.shot .cv::after{content:"";position:absolute;left:8%;right:8%;top:6%;height:14%;background:rgba(255,255,255,.9);border-radius:.3em}
+.shot.ph{width:46%;padding:.8em;border-radius:1.6em}.shot .tm{display:flex;justify-content:space-between;font-size:.9em;font-weight:600;margin:.2em .2em .8em}.shot .tm em{font-style:normal;color:#1f7a4a}.shot .gr{display:grid;grid-template-columns:1fr 1fr;gap:.6em}.shot .it{border-radius:.7em;background:#f1efec;padding:.5em}.shot .it i{display:block;aspect-ratio:1/1;border-radius:.5em;background:linear-gradient(135deg,var(--a),var(--b))}.shot .it p{margin:.4em 0 0;font-size:.85em;font-weight:600}.shot .it small{color:#777;font-size:.8em}.shot .ct{margin-top:.8em;padding:.8em;border-radius:99px;background:#1f7a4a;color:#fff;text-align:center;font-weight:600;font-size:.9em}
+.shot .wc{aspect-ratio:1.6/1;border-radius:.9em;background:linear-gradient(135deg,#1A316E,#007FFF);color:#fff;padding:.9em;display:flex;flex-direction:column;justify-content:space-between;margin-bottom:.8em}.shot .wc small{opacity:.8}.shot .wc b{font-size:1.15em;letter-spacing:.08em;font-weight:600}.shot .wc span{font-size:.75em;opacity:.8;letter-spacing:.1em}.shot .tx{display:flex;align-items:center;gap:.6em;padding:.45em 0;font-size:.85em}.shot .tx i{width:1.8em;height:1.8em;border-radius:50%;background:var(--a)}.shot .tx span{flex:1;font-weight:600}.shot .tx em{font-style:normal;color:#555}.shot .ct.bl{background:#1A316E}
+.shot.gm{width:78%;background:#14151c;color:#fff}.shot.gm .sh{border-bottom-color:rgba(255,255,255,.1)}.shot.gm .sh i{background:#3a3b46}.shot .gh{margin:1.1em 1.1em 0;border-radius:.8em;padding:1em;aspect-ratio:2.2/1;background:linear-gradient(135deg,#E98D34,#D0A8D8 60%,#1A316E);display:flex;flex-direction:column;justify-content:flex-end}.shot .gh b{font-size:1.2em;font-weight:600}.shot .gh .pb{height:.35em;border-radius:99px;background:rgba(255,255,255,.3);margin:.5em 0 .3em}.shot .gh .pb::after{content:"";display:block;width:62%;height:100%;border-radius:99px;background:#fff}.shot .gh small{font-size:.85em;opacity:.9}.shot .gt{display:grid;grid-template-columns:repeat(3,1fr);gap:.7em;padding:.9em 1.1em 0}.shot .gt i{display:block;aspect-ratio:1/1;border-radius:.6em;background:linear-gradient(135deg,var(--a),var(--b))}.shot .gf{display:flex;align-items:center;padding:.9em 1.1em 1.1em;font-size:.85em;color:#aaa}.shot .gf i{width:1.8em;height:1.8em;border-radius:50%;background:var(--a);border:2px solid #14151c;margin-left:-.5em}.shot .gf i:first-child{margin-left:0}.shot .gf span{margin-left:.8em}
+.pcap{display:flex;gap:6px;align-items:center;font-size:16px;margin-top:8px}
+.pcap .t{font-weight:500}
+.pblurb{margin:4px 0 0;font-size:15px;line-height:1.35;max-width:380px;color:rgba(var(--ink),.55)}
+.soon{opacity:.55}
+.about{margin-top:112px;max-width:760px}.about .bio p{margin:0 0 16px;font-size:19px;line-height:1.4;color:rgba(var(--ink),.55)}.about .bio p:first-child{color:rgba(var(--ink),.85)}.tl{margin-top:72px}.about .row{display:grid;grid-template-columns:minmax(80px,28%) 1fr;padding-bottom:24px;font-size:18px;line-height:1.3}.about .yr{color:rgba(var(--ink),.45)}.about .yr.now{color:#C8532A}.about .row b{display:block;font-weight:500;color:rgba(var(--ink),.85)}.about .r{color:rgba(var(--ink),.45)}
+.process div{border-top:1px solid var(--line);padding-top:12px}
+.process small{color:rgba(var(--ink),.45);font-size:17px}
+.process p{margin:6px 0 0;font-size:22px;line-height:1.15}
+footer{margin-top:96px;padding-top:24px;border-top:1px solid var(--line);display:flex;justify-content:space-between;gap:24px;flex-wrap:wrap}
+footer .big{font-family:"Cormorant Garamond",Garamond,Georgia,serif;font-size:clamp(32px,4.4vw,56px);letter-spacing:-.02em;font-weight:500;line-height:1}
+footer a:hover{text-decoration:underline}
+.rv{opacity:0;filter:blur(6px);transform:translateY(8px);transition:opacity .8s ease,filter .8s ease,transform .8s ease}
+.rv.in{opacity:1;filter:none;transform:none}
+@media (max-width:1023px){
+.shell{display:block;padding:0 20px}
+aside{display:none}
+.mobilebar{display:flex;justify-content:space-between;align-items:center;position:sticky;top:env(safe-area-inset-top,0px);background:var(--bg);padding:16px 0;z-index:10}
+.mobilebar nav{display:flex;gap:16px}.mobilebar a{color:rgba(var(--ink),.45)}
+main{padding-top:24px}
+.meta{grid-template-columns:1fr}.meta .a,.meta .b{grid-column:auto}
+.work{grid-template-columns:1fr}.col:nth-child(2){padding-top:0}
+.about .bio p{font-size:17px}.about .row{grid-template-columns:90px 1fr}
+.stage{aspect-ratio:4/3}}
+@media (prefers-reduced-motion:reduce){.rv{transition:none;opacity:1;filter:none;transform:none}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<div class="mobilebar"><a href="#top" class="i45">Jaydee DeJesus</a><nav><a href="#work">Work</a><a href="#about">About me</a><a href="#contact">Contact</a></nav></div>
+<div class="shell" id="top">
+<aside>
+  <a class="name" href="#top">Jaydee DeJesus</a>
+  <nav class="side"><a href="#work" class="on">Work</a><a href="#about">About me</a><a href="#contact">Contact</a></nav>
+</aside>
+<main>
+  <section class="rv">
+    <h1 class="hero">Crafted with Care,<br>Built for Results</h1>
+    <div class="meta">
+      <div class="b"><p class="i55">Previously</p><p class="i80">Walmart, EA, Visa, Albertsons</p></div>
+    </div>
+  </section>
+
+
+  <section id="work" class="work">
+    <div class="col">
+      <a class="proj rv" href="case-study-hygia.html"><div class="thumb" style="background:#E98D3450"><div class="shot"><div class="sh"><i></i><i></i><i></i><span>Hygia Assistant</span></div><div class="sb"><div class="m u">Which counties have the longest wait times for clinic appointments?</div><div class="m a">Three counties stand out this quarter. Here is the trend:<div class="ch"><b style="height:90%"></b><b style="height:70%"></b><b style="height:55%"></b><b style="height:40%"></b><b style="height:30%"></b></div><small>Source: county clinic data</small></div></div><div class="in">Ask a question&hellip;<span></span></div></div></div>
+        <div class="pcap"><span class="t">Hygia Health AI Assistant</span></div>
+        <p class="pblurb">An AI tool that turns complex health data into clear, conversational answers.</p></a>
+      <a class="proj rv" href="case-study-cbcs.html"><div class="thumb" style="background:#D0A8D850"><div class="shot sl"><div class="lb"><b>9.8</b><span>NM/MT<br>Cert 0000000</span><em>Verified</em></div><div class="cv"></div></div></div>
+        <div class="pcap"><span class="t">CBCS Comics</span></div>
+        <p class="pblurb">A clearer, more trustworthy experience for submitting, tracking and verifying graded comics.</p></a>
+      <a class="proj rv" href="case-study-visa.html"><div class="thumb" style="background:#D6DCEB"><div class="shot ph"><div class="tm"><span>Wallet</span><em>&bull;&bull;&bull;</em></div><div class="wc"><small>Debit</small><b>&bull;&bull;&bull;&bull; 4242</b><span>CARDHOLDER</span></div><div class="tx"><i style="--a:#E98D34"></i><span>Coffee shop</span><em>-$4.50</em></div><div class="tx"><i style="--a:#7AAEE9"></i><span>Transit</span><em>-$2.75</em></div><div class="tx"><i style="--a:#8fd18a"></i><span>Grocery</span><em>-$38.20</em></div><div class="ct bl">Pay</div></div></div>
+        <div class="pcap"><span class="t">Visa Digital Wallets</span></div>
+        <p class="pblurb">Consumer-facing wallets, apps and responsive websites across mobile and web.</p></a>
+    </div>
+    <div class="col">
+      <a class="proj rv" href="case-study-beckett.html"><div class="thumb" style="background:#7AAEE950"><div class="shot"><div class="sh"><i></i><i></i><i></i><span>Marketplace</span></div><div class="fl"><em class="on">All</em><em>Graded</em><em>Raw</em><em>Sealed</em></div><div class="pg"><div class="pc"><i style="--a:#7AAEE9;--b:#1A316E"></i><p>Rookie card</p><small>$240</small></div><div class="pc"><i style="--a:#E98D34;--b:#8a3b12"></i><p>Graded slab</p><small>$1,150</small></div><div class="pc"><i style="--a:#D0A8D8;--b:#4a2a63"></i><p>Sealed box</p><small>$520</small></div><div class="pc"><i style="--a:#9ad1c0;--b:#1f5a4a"></i><p>Vintage card</p><small>$310</small></div><div class="pc"><i style="--a:#f3c08a;--b:#b0561a"></i><p>Autograph</p><small>$680</small></div><div class="pc"><i style="--a:#a8b6e8;--b:#2b3a8c"></i><p>Set break</p><small>$95</small></div></div></div></div>
+        <div class="pcap"><span class="t">Beckett Collectibles Redesign</span></div>
+        <p class="pblurb">A modern ecommerce redesign built around optimized customer workflows.</p></a>
+      <a class="proj rv" href="case-study-albertsons.html"><div class="thumb" style="background:#E8F0EE"><div class="shot ph"><div class="tm"><span>Tomorrow, 8&ndash;9 am</span><em>&#9733; 4.5</em></div><div class="gr"><div class="it"><i style="--a:#e8664f;--b:#a3261a"></i><p>Honeycrisp apples</p><small>$3.99</small></div><div class="it"><i style="--a:#8fd18a;--b:#2f7a3a"></i><p>Baby spinach</p><small>$2.49</small></div><div class="it"><i style="--a:#f6b04a;--b:#d9701a"></i><p>Navel oranges</p><small>$4.50</small></div><div class="it"><i style="--a:#e8c58a;--b:#a8772e"></i><p>Sourdough loaf</p><small>$5.00</small></div></div><div class="ct">View cart &middot; 6 items</div></div></div>
+        <div class="pcap"><span class="t">Albertsons Delivery App</span></div>
+        <p class="pblurb">Raised the app rating from 3 to 4.5 stars and lifted first-time conversion by 20%+.</p></a>
+      <a class="proj rv" href="case-study-ea.html"><div class="thumb" style="background:#E4E1EE"><div class="shot gm"><div class="sh"><i></i><i></i><i></i><span>Game Hub</span></div><div class="gh"><b>Continue playing</b><div class="pb"></div><small>62% complete</small></div><div class="gt"><i style="--a:#7AAEE9;--b:#1A316E"></i><i style="--a:#8fd18a;--b:#1f5a4a"></i><i style="--a:#f3c08a;--b:#b0561a"></i></div><div class="gf"><i style="--a:#E98D34"></i><i style="--a:#D0A8D8"></i><i style="--a:#7AAEE9"></i><span>3 friends online</span></div></div></div>
+        <div class="pcap"><span class="t">Electronic Arts</span></div>
+        <p class="pblurb">Clear, engaging player experiences for games and companion apps.</p></a>
+    </div>
+  </section>
+
+  <section id="about" class="about rv">
+    <div class="bio"><p>I'm a product design leader with 15+ years of experience and a passion for human-centered solutions.</p><p>I make scalable systems that turn ambiguity into simple, high-impact user experiences, across fintech, e-commerce, enterprise security and AI-powered tools.</p><p>Open to new opportunities. Reach out if you'd like to work together!</p></div><div class="tl"><div class="row"><span class="yr now">Now</span><div><b>Available for new projects</b></div></div><div class="row"><span class="yr">2025</span><div><b>Hygia Health Services</b><span class="r">Staff Designer</span></div></div><div class="row"><span class="yr">2024</span><div><b>Albertsons</b><span class="r">Senior UX Designer</span></div></div><div class="row"><span class="yr">2022</span><div><b>Beckett Collectibles</b><span class="r">Principal UX Designer</span></div></div><div class="row"><span class="yr">2020</span><div><b>VAE Inc.</b><span class="r">Senior UX Designer</span></div></div><div class="row"><span class="yr">2019</span><div><b>Ventive</b><span class="r">Senior UX Designer</span></div></div><div class="row"><span class="yr">2019</span><div><b>Clickbank</b><span class="r">Senior UX Designer</span></div></div><div class="row"><span class="yr">2016</span><div><b>Albertsons</b><span class="r">Senior UX Designer</span></div></div><div class="row"><span class="yr">2012</span><div><b>Visa</b><span class="r">Senior UX Designer</span></div></div></div>
+    
+    
+    
+  </section>
+
+  <footer id="contact" class="rv">
+    <div class="big">Let's make something<br>that feels obvious.</div>
+    <div class="i55"><a href="mailto:jaydee.dejesus@gmail.com">jaydee.dejesus@gmail.com</a></div>
+  </footer>
+</main>
+</div>
+<script>
+(function(){
+var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}})},{threshold:.12});
+document.querySelectorAll('.rv').forEach(function(el,i){el.style.transitionDelay=(i%3)*60+'ms';io.observe(el)});
+var links=document.querySelectorAll('nav.side a');
+var secs=['work','about','contact'].map(function(id){return document.getElementById(id)});
+addEventListener('scroll',function(){var y=scrollY+innerHeight*.4,cur=0;secs.forEach(function(s,i){if(s&&s.offsetTop<=y)cur=i});links.forEach(function(a,i){a.classList.toggle('on',i===cur)})},{passive:true});
+})();
+</script>
+</body>
+</html>
