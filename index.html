@@ -3,14 +3,16 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>Jaydee DeJesus | UX Designer</title>
+<title>Jaydee DeJesus | Staff Designer</title>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600&display=swap">
 <style>
 :root{color-scheme:light;--bg:#f5f5f5;--ink:17,17,17;--panel:#fff;--line:rgba(0,0,0,.08);--ov:rgba(255,255,255,.35);--gut:24px;
 box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
 html{scroll-behavior:smooth;scroll-padding-top:env(safe-area-inset-top,0px)}
 *{box-sizing:border-box}
-body{margin:0;background:var(--bg);color:rgb(var(--ink));font:400 16px/1.35 "Helvetica Neue",Helvetica,Arial,sans-serif;-webkit-font-smoothing:antialiased}
+
+
+body{margin:0;background:#f5f5f5;color:rgb(var(--ink));font:400 16px/1.35 "Helvetica Neue",Helvetica,Arial,sans-serif;-webkit-font-smoothing:antialiased}
 a{color:inherit;text-decoration:none}
 .i80{color:rgba(var(--ink),.8)}.i55{color:rgba(var(--ink),.55)}.i45{color:rgba(var(--ink),.45)}.i25{color:rgba(var(--ink),.25)}
 .shell{display:grid;grid-template-columns:repeat(12,1fr);column-gap:var(--gut);max-width:1440px;margin:0 auto;padding:0 32px}
@@ -49,13 +51,11 @@ h1.hero{font-family:"Cormorant Garamond",Garamond,Georgia,serif;font-weight:500;
 .work{display:grid;grid-template-columns:1fr 1fr;gap:32px var(--gut);margin-top:56px}
 .col{display:contents}
 .work{align-items:start}
-.col:nth-child(1) .proj:nth-child(1){order:1}.col:nth-child(2) .proj:nth-child(1){order:2}
-.col:nth-child(1) .proj:nth-child(2){order:3}.col:nth-child(2) .proj:nth-child(2){order:4}
-.col:nth-child(1) .proj:nth-child(3){order:5}.col:nth-child(2) .proj:nth-child(3){order:6}
 .proj{display:block}
 .thumb{position:relative;aspect-ratio:1/1;border-radius:4px;overflow:hidden;box-shadow:inset 0 0 0 1px var(--line);display:grid;place-items:center}
 .thumb::after{content:"";position:absolute;inset:0;background:transparent;transition:background .3s}
 .proj:hover .thumb::after{background:var(--ov)}
+.thumb video,.thumb img{display:block;width:100%;height:100%;object-fit:cover;transition:transform .5s cubic-bezier(.2,.7,.2,1)}.proj:hover .thumb img,.proj:hover .thumb video{transform:scale(1.03)}
 .thumb .ui{transition:transform .5s cubic-bezier(.2,.7,.2,1)}
 .proj:hover .ui{transform:translateY(-6px) scale(1.03)}
 .ui{width:62%;background:rgba(255,255,255,.85);border-radius:10px;padding:12px;box-shadow:0 14px 34px rgba(0,0,0,.14)}
@@ -78,19 +78,21 @@ h1.hero{font-family:"Cormorant Garamond",Garamond,Georgia,serif;font-weight:500;
 .pcap .t{font-weight:500}
 .pblurb{margin:4px 0 0;font-size:15px;line-height:1.35;max-width:380px;color:rgba(var(--ink),.55)}
 .soon{opacity:.55}
-.about{margin-top:112px;max-width:760px}.about .bio p{margin:0 0 16px;font-size:19px;line-height:1.4;color:rgba(var(--ink),.55)}.about .bio p:first-child{color:rgba(var(--ink),.85)}.tl{margin-top:72px}.about .row{display:grid;grid-template-columns:minmax(80px,28%) 1fr;padding-bottom:24px;font-size:18px;line-height:1.3}.about .yr{color:rgba(var(--ink),.45)}.about .yr.now{color:#C8532A}.about .row b{display:block;font-weight:500;color:rgba(var(--ink),.85)}.about .r{color:rgba(var(--ink),.45)}
+.about{margin-top:112px}
+.about .ah{font:500 clamp(28px,3vw,36px)/1.1 "Cormorant Garamond",Garamond,Georgia,serif;letter-spacing:-.01em;margin:0 0 20px;color:rgb(var(--ink))}.about .bio{max-width:760px}.lgl{margin:72px 0 24px;color:rgba(var(--ink),.45)}.logos{overflow:hidden;-webkit-mask-image:linear-gradient(90deg,transparent,#000 10%,#000 90%,transparent);mask-image:linear-gradient(90deg,transparent,#000 10%,#000 90%,transparent)}.track{display:flex;align-items:center;gap:64px;width:max-content;animation:slide 36s linear infinite}.logos:hover .track{animation-play-state:paused}.lg{font-size:28px;line-height:1;color:rgba(var(--ink),.5);white-space:nowrap;transition:color .2s}.lg:hover{color:rgb(var(--ink))}@keyframes slide{to{transform:translateX(calc(-50% - 32px))}}@media (prefers-reduced-motion:reduce){.track{animation:none}.logos{overflow-x:auto;-webkit-mask-image:none;mask-image:none}}
+.about .bio p{margin:0 0 16px;font-size:19px;line-height:1.4;color:rgba(var(--ink),.55)}.about .bio p:first-child{color:rgba(var(--ink),.85)}.tl{margin-top:72px;max-width:760px}.about .row{display:grid;grid-template-columns:minmax(80px,28%) 1fr;padding-bottom:24px;font-size:18px;line-height:1.3}.about .yr{color:rgba(var(--ink),.45)}.about .yr.now{color:#C8532A}.about .row b{display:block;font-weight:500;color:rgba(var(--ink),.85)}.about .r{color:rgba(var(--ink),.45)}
 .process div{border-top:1px solid var(--line);padding-top:12px}
 .process small{color:rgba(var(--ink),.45);font-size:17px}
 .process p{margin:6px 0 0;font-size:22px;line-height:1.15}
 footer{margin-top:96px;padding-top:24px;border-top:1px solid var(--line);display:flex;justify-content:space-between;gap:24px;flex-wrap:wrap}
 footer .big{font-family:"Cormorant Garamond",Garamond,Georgia,serif;font-size:clamp(32px,4.4vw,56px);letter-spacing:-.02em;font-weight:500;line-height:1}
-footer a:hover{text-decoration:underline}
+footer a{transition:color .15s}footer a:hover{color:#e02020;text-decoration:none}
 .rv{opacity:0;filter:blur(6px);transform:translateY(8px);transition:opacity .8s ease,filter .8s ease,transform .8s ease}
 .rv.in{opacity:1;filter:none;transform:none}
 @media (max-width:1023px){
 .shell{display:block;padding:0 20px}
 aside{display:none}
-.mobilebar{display:flex;justify-content:space-between;align-items:center;position:sticky;top:env(safe-area-inset-top,0px);background:var(--bg);padding:16px 0;z-index:10}
+.mobilebar{display:flex;justify-content:space-between;align-items:center;position:sticky;top:env(safe-area-inset-top,0px);background:rgba(245,245,245,.85);-webkit-backdrop-filter:blur(8px);backdrop-filter:blur(8px);padding:16px 0;z-index:10}
 .mobilebar nav{display:flex;gap:16px}.mobilebar a{color:rgba(var(--ink),.45)}
 main{padding-top:24px}
 .meta{grid-template-columns:1fr}.meta .a,.meta .b{grid-column:auto}
@@ -98,60 +100,54 @@ main{padding-top:24px}
 .about .bio p{font-size:17px}.about .row{grid-template-columns:90px 1fr}
 .stage{aspect-ratio:4/3}}
 @media (prefers-reduced-motion:reduce){.rv{transition:none;opacity:1;filter:none;transform:none}html{scroll-behavior:auto}}
+body::before{content:"";position:fixed;inset:0;z-index:-1;pointer-events:none;opacity:.5;background-image:url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='200' height='200'><filter id='n'><feTurbulence type='fractalNoise' baseFrequency='.85' numOctaves='2' stitchTiles='stitch'/><feColorMatrix values='0 0 0 0 0  0 0 0 0 0  0 0 0 0 0  0 0 0 .07 0'/></filter><rect width='100%' height='100%' filter='url(%23n)'/></svg>")}
+
+a:hover{text-decoration:none}a.name:hover,nav.side a:hover,.meta a:hover,a.i45:hover,.proj:hover .pcap,.proj:hover .pcap .t{color:#e02020}.meta a:hover{border-color:transparent}a.name,nav.side a,.meta a,.pcap,.pcap .t{transition:color .15s,border-color .15s}
+@media (hover:hover) and (pointer:fine){html,body,a,a *,button,img{cursor:none!important}}@property --x{syntax:"<length-percentage>";inherits:true;initial-value:-100px}@property --y{syntax:"<length-percentage>";inherits:true;initial-value:-100px}.cursor{position:fixed;left:var(--x);top:var(--y);width:31px;height:31px;border-radius:50%;background:#fff;mix-blend-mode:difference;transform:translate(-50%,-50%);transition:width .2s cubic-bezier(.22,1,.36,1),height .2s cubic-bezier(.22,1,.36,1),opacity .25s;pointer-events:none;will-change:left,top;z-index:2147483647;opacity:0}.cursor.on{opacity:1}.cursor.link{width:124px;height:124px}
+@media (hover:none),(pointer:coarse){.cursor{display:none}}
 </style>
+<style>.lede,.sec p,.sec p:first-child,.about .bio p,.about .bio p:first-child{font-size:16px;line-height:1.4;color:rgba(var(--ink),.7)}.about .row,.pblurb,.ba2-label,.ba2-sub{font-size:16px}@media (max-width:760px){.ba2-sub{font-size:16px}}</style>
 </head>
 <body>
-<div class="mobilebar"><a href="#top" class="i45">Jaydee DeJesus</a><nav><a href="#work">Work</a><a href="#about">About me</a><a href="#contact">Contact</a></nav></div>
+
+<div class="mobilebar"><a href="#top" class="i45">Jaydee DeJesus<span style="display:block">Staff Designer</span></a><nav><a href="#work">Work</a><a href="#about">About me</a><a href="mailto:jaydee.dejesus@gmail.com">Contact</a></nav></div>
 <div class="shell" id="top">
 <aside>
-  <a class="name" href="#top">Jaydee DeJesus</a>
-  <nav class="side"><a href="#work" class="on">Work</a><a href="#about">About me</a><a href="#contact">Contact</a></nav>
-</aside>
+  <a class="name" href="#top">Jaydee DeJesus<span style="display:block">Staff Designer</span></a>
+  <nav class="side"><a href="#work" class="on">Work</a><a href="#about">About me</a><a href="mailto:jaydee.dejesus@gmail.com">Contact</a></nav></aside>
 <main>
   <section class="rv">
-    <h1 class="hero">Crafted with Care,<br>Built for Results</h1>
-    <div class="meta">
-      <div class="b"><p class="i55">Previously</p><p class="i80">Walmart, EA, Visa, Albertsons</p></div>
-    </div>
-  </section>
+    <h1 class="hero">Crafted with Care<br>Built for Results</h1>
+      </section>
 
 
   <section id="work" class="work">
     <div class="col">
-      <a class="proj rv" href="case-study-hygia.html"><div class="thumb" style="background:#E98D3450"><div class="shot"><div class="sh"><i></i><i></i><i></i><span>Hygia Assistant</span></div><div class="sb"><div class="m u">Which counties have the longest wait times for clinic appointments?</div><div class="m a">Three counties stand out this quarter. Here is the trend:<div class="ch"><b style="height:90%"></b><b style="height:70%"></b><b style="height:55%"></b><b style="height:40%"></b><b style="height:30%"></b></div><small>Source: county clinic data</small></div></div><div class="in">Ask a question&hellip;<span></span></div></div></div>
-        <div class="pcap"><span class="t">Hygia Health AI Assistant</span></div>
-        <p class="pblurb">An AI tool that turns complex health data into clear, conversational answers.</p></a>
-      <a class="proj rv" href="case-study-cbcs.html"><div class="thumb" style="background:#D0A8D850"><div class="shot sl"><div class="lb"><b>9.8</b><span>NM/MT<br>Cert 0000000</span><em>Verified</em></div><div class="cv"></div></div></div>
+      <a class="proj rv" href="case-study-cbcs.html"><div class="thumb" style="background:#D0A8D850"><video muted playsinline preload="metadata" poster="videos/cbcs.jpg" data-loop="3" aria-label="CBCS Comics website walkthrough"><source src="videos/cbcs.mp4" type="video/mp4"></video></div>
         <div class="pcap"><span class="t">CBCS Comics</span></div>
         <p class="pblurb">A clearer, more trustworthy experience for submitting, tracking and verifying graded comics.</p></a>
-      <a class="proj rv" href="case-study-visa.html"><div class="thumb" style="background:#D6DCEB"><div class="shot ph"><div class="tm"><span>Wallet</span><em>&bull;&bull;&bull;</em></div><div class="wc"><small>Debit</small><b>&bull;&bull;&bull;&bull; 4242</b><span>CARDHOLDER</span></div><div class="tx"><i style="--a:#E98D34"></i><span>Coffee shop</span><em>-$4.50</em></div><div class="tx"><i style="--a:#7AAEE9"></i><span>Transit</span><em>-$2.75</em></div><div class="tx"><i style="--a:#8fd18a"></i><span>Grocery</span><em>-$38.20</em></div><div class="ct bl">Pay</div></div></div>
-        <div class="pcap"><span class="t">Visa Digital Wallets</span></div>
-        <p class="pblurb">Consumer-facing wallets, apps and responsive websites across mobile and web.</p></a>
-    </div>
-    <div class="col">
-      <a class="proj rv" href="case-study-beckett.html"><div class="thumb" style="background:#7AAEE950"><div class="shot"><div class="sh"><i></i><i></i><i></i><span>Marketplace</span></div><div class="fl"><em class="on">All</em><em>Graded</em><em>Raw</em><em>Sealed</em></div><div class="pg"><div class="pc"><i style="--a:#7AAEE9;--b:#1A316E"></i><p>Rookie card</p><small>$240</small></div><div class="pc"><i style="--a:#E98D34;--b:#8a3b12"></i><p>Graded slab</p><small>$1,150</small></div><div class="pc"><i style="--a:#D0A8D8;--b:#4a2a63"></i><p>Sealed box</p><small>$520</small></div><div class="pc"><i style="--a:#9ad1c0;--b:#1f5a4a"></i><p>Vintage card</p><small>$310</small></div><div class="pc"><i style="--a:#f3c08a;--b:#b0561a"></i><p>Autograph</p><small>$680</small></div><div class="pc"><i style="--a:#a8b6e8;--b:#2b3a8c"></i><p>Set break</p><small>$95</small></div></div></div></div>
-        <div class="pcap"><span class="t">Beckett Collectibles Redesign</span></div>
+      <a class="proj rv" href="case-study-beckett.html"><div class="thumb" style="background:#7AAEE950"><video muted playsinline preload="metadata" poster="videos/beckett.jpg" data-loop="3" aria-label="Beckett Collectibles website walkthrough"><source src="videos/beckett.mp4" type="video/mp4"></video></div>
+        <div class="pcap"><span class="t">Beckett Collectibles</span></div>
         <p class="pblurb">A modern ecommerce redesign built around optimized customer workflows.</p></a>
-      <a class="proj rv" href="case-study-albertsons.html"><div class="thumb" style="background:#E8F0EE"><div class="shot ph"><div class="tm"><span>Tomorrow, 8&ndash;9 am</span><em>&#9733; 4.5</em></div><div class="gr"><div class="it"><i style="--a:#e8664f;--b:#a3261a"></i><p>Honeycrisp apples</p><small>$3.99</small></div><div class="it"><i style="--a:#8fd18a;--b:#2f7a3a"></i><p>Baby spinach</p><small>$2.49</small></div><div class="it"><i style="--a:#f6b04a;--b:#d9701a"></i><p>Navel oranges</p><small>$4.50</small></div><div class="it"><i style="--a:#e8c58a;--b:#a8772e"></i><p>Sourdough loaf</p><small>$5.00</small></div></div><div class="ct">View cart &middot; 6 items</div></div></div>
-        <div class="pcap"><span class="t">Albertsons Delivery App</span></div>
-        <p class="pblurb">Raised the app rating from 3 to 4.5 stars and lifted first-time conversion by 20%+.</p></a>
-      <a class="proj rv" href="case-study-ea.html"><div class="thumb" style="background:#E4E1EE"><div class="shot gm"><div class="sh"><i></i><i></i><i></i><span>Game Hub</span></div><div class="gh"><b>Continue playing</b><div class="pb"></div><small>62% complete</small></div><div class="gt"><i style="--a:#7AAEE9;--b:#1A316E"></i><i style="--a:#8fd18a;--b:#1f5a4a"></i><i style="--a:#f3c08a;--b:#b0561a"></i></div><div class="gf"><i style="--a:#E98D34"></i><i style="--a:#D0A8D8"></i><i style="--a:#7AAEE9"></i><span>3 friends online</span></div></div></div>
+      <a class="proj rv" href="case-study-visa.html"><div class="thumb" style="background:#fff"><video muted playsinline preload="metadata" poster="videos/visa.jpg" data-loop="3" aria-label="Visa Super Bowl app walkthrough"><source src="videos/visa.mp4" type="video/mp4"></video></div>
+        <div class="pcap"><span class="t">Visa</span></div>
+        <p class="pblurb">Consumer-facing wallets, apps and responsive websites across mobile and web.</p></a>
+      <a class="proj rv" href="case-study-albertsons.html"><div class="thumb" style="background:#fff"><video muted playsinline preload="metadata" poster="videos/albertsons.jpg" data-loop="3" aria-label="Albertsons app walkthrough"><source src="videos/albertsons.mp4" type="video/mp4"></video></div>
+        <div class="pcap"><span class="t">Albertsons</span></div>
+        <p class="pblurb">Raised the app rating from 3 to 4.5 stars and lifted first-time conversion by over 20%.</p></a>
+      <a class="proj rv" href="case-study-ea.html"><div class="thumb" style="background:#fff"><video muted playsinline preload="metadata" poster="videos/ea.jpg" data-loop="3" aria-label="EA Store campaign pages walkthrough"><source src="videos/ea.mp4" type="video/mp4"></video></div>
         <div class="pcap"><span class="t">Electronic Arts</span></div>
         <p class="pblurb">Clear, engaging player experiences for games and companion apps.</p></a>
+      <div class="proj soon rv"><div class="thumb" style="background:#ececec"><svg class="ui" viewBox="0 0 100 100" role="img" aria-label="Medical cross" style="width:34%;background:none;padding:0;box-shadow:none;border-radius:0"><path fill="#8a8a8a" d="M36 6h28a6 6 0 0 1 6 6v22h22a6 6 0 0 1 6 6v20a6 6 0 0 1-6 6H70v22a6 6 0 0 1-6 6H36a6 6 0 0 1-6-6V66H8a6 6 0 0 1-6-6V40a6 6 0 0 1 6-6h22V12a6 6 0 0 1 6-6z"/></svg></div>
+        <div class="pcap" style="flex-direction:column;align-items:flex-start;gap:2px"><span class="t">AI health assistant</span><span class="i45">Coming soon</span></div></div>
     </div>
   </section>
 
   <section id="about" class="about rv">
-    <div class="bio"><p>I'm a product design leader with 15+ years of experience and a passion for human-centered solutions.</p><p>I make scalable systems that turn ambiguity into simple, high-impact user experiences, across fintech, e-commerce, enterprise security and AI-powered tools.</p><p>Open to new opportunities. Reach out if you'd like to work together!</p></div><div class="tl"><div class="row"><span class="yr now">Now</span><div><b>Available for new projects</b></div></div><div class="row"><span class="yr">2025</span><div><b>Hygia Health Services</b><span class="r">Staff Designer</span></div></div><div class="row"><span class="yr">2024</span><div><b>Albertsons</b><span class="r">Senior UX Designer</span></div></div><div class="row"><span class="yr">2022</span><div><b>Beckett Collectibles</b><span class="r">Principal UX Designer</span></div></div><div class="row"><span class="yr">2020</span><div><b>VAE Inc.</b><span class="r">Senior UX Designer</span></div></div><div class="row"><span class="yr">2019</span><div><b>Ventive</b><span class="r">Senior UX Designer</span></div></div><div class="row"><span class="yr">2019</span><div><b>Clickbank</b><span class="r">Senior UX Designer</span></div></div><div class="row"><span class="yr">2016</span><div><b>Albertsons</b><span class="r">Senior UX Designer</span></div></div><div class="row"><span class="yr">2012</span><div><b>Visa</b><span class="r">Senior UX Designer</span></div></div></div>
-    
-    
-    
-  </section>
+    <h2 class="ah">About Me</h2>
+    <div class="bio"><p>I’m a Staff-level product designer with 15+ years of experience building across fintech, ecommerce, enterprise security, and AI-powered tools. I specialize in turning complex ambiguity into simple, scalable products that drive measurable business impact.</p>
+    <p>My strength lies in cross-functional alignment. I partner early with product, engineering, and business stakeholders, facilitating workshops and bringing clear rationale to the table so teams can build consensus and move quickly.</p><p>Today, I actively integrate AI into my design workflow to accelerate research and rapid iteration, allowing teams to validate more ideas and ship higher-quality work faster.</p></div></section>
 
-  <footer id="contact" class="rv">
-    <div class="big">Let's make something<br>that feels obvious.</div>
-    <div class="i55"><a href="mailto:jaydee.dejesus@gmail.com">jaydee.dejesus@gmail.com</a></div>
-  </footer>
 </main>
 </div>
 <script>
@@ -163,5 +159,7 @@ var secs=['work','about','contact'].map(function(id){return document.getElementB
 addEventListener('scroll',function(){var y=scrollY+innerHeight*.4,cur=0;secs.forEach(function(s,i){if(s&&s.offsetTop<=y)cur=i});links.forEach(function(a,i){a.classList.toggle('on',i===cur)})},{passive:true});
 })();
 </script>
+<script>(function(){var STOP={cbcs:13.6,beckett:13.6,visa:14.75,albertsons:13.35,ea:11.5};var vs=document.querySelectorAll(".thumb video");if(!vs.length)return;function run(v){if(v._r)return;v._r=1;var k=0,n=+v.dataset.loop||2,name=v.querySelector("source").getAttribute("src").split("/").pop().replace(".mp4","");v.addEventListener("ended",function(){if(++k<n){v.currentTime=0;v.play().catch(function(){})}else{v.currentTime=Math.min(STOP[name]||v.duration-.1,v.duration-.05)}});v.play().catch(function(){})}if("IntersectionObserver"in window){var io=new IntersectionObserver(function(e){e.forEach(function(x){if(x.isIntersecting){run(x.target);io.unobserve(x.target)}})},{threshold:.4});vs.forEach(function(v){io.observe(v)})}else vs.forEach(run)})();</script>
+<i class="cursor" style="--i:0"></i><script>(function(){if(!window.matchMedia||!matchMedia("(hover:hover) and (pointer:fine)").matches)return;var c=document.querySelector(".cursor"),r=document.documentElement;if(!c)return;document.addEventListener("pointermove",function(e){r.style.setProperty("--x",e.clientX+"px");r.style.setProperty("--y",e.clientY+"px");c.classList.add("on");var t=e.target;c.classList.toggle("link",!!(t&&t.closest&&t.closest("a,button")))},{passive:true});document.addEventListener("mouseleave",function(){c.classList.remove("on")});document.addEventListener("mouseenter",function(){c.classList.add("on")})})();</script>
 </body>
 </html>
