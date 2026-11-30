@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>Jaydee DeJesus | Staff Designer</title>
+<title>Jaydee DeJesus | UX Designer</title>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600&display=swap">
 <style>
 :root{color-scheme:light;--bg:#f5f5f5;--ink:17,17,17;--panel:#fff;--line:rgba(0,0,0,.08);--ov:rgba(255,255,255,.35);--gut:24px;
@@ -16,14 +16,14 @@ body{margin:0;background:#f5f5f5;color:rgb(var(--ink));font:400 16px/1.35 "Helve
 a{color:inherit;text-decoration:none}
 .i80{color:rgba(var(--ink),.8)}.i55{color:rgba(var(--ink),.55)}.i45{color:rgba(var(--ink),.45)}.i25{color:rgba(var(--ink),.25)}
 .shell{display:grid;grid-template-columns:repeat(12,1fr);column-gap:var(--gut);max-width:1440px;margin:0 auto;padding:0 32px}
-aside{grid-column:1/3;position:sticky;top:0;align-self:start;height:100dvh;padding-top:24px}
-aside .name{display:block;color:rgba(var(--ink),.45)}
-nav.side{display:flex;flex-direction:column;gap:12px;margin-top:96px}
+aside{grid-column:1/11;grid-row:1;z-index:2;pointer-events:none;position:relative;top:0;align-self:start;height:100dvh;padding-top:24px}
+aside .name{display:block;width:max-content;pointer-events:auto;margin-left:calc((100% + var(--gut))*.2);color:rgba(var(--ink),.45)}
+nav.side{pointer-events:auto;width:max-content;display:flex;flex-direction:column;gap:12px;margin-top:96px}
 nav.side a{color:rgba(var(--ink),.4);transition:color .2s;line-height:1}
 nav.side a:hover,nav.side a.on{color:rgb(var(--ink))}
 .theme{position:absolute;right:0;top:24px;background:none;border:0;color:rgba(var(--ink),.4);font:inherit;cursor:pointer;padding:0}
 .theme:hover{color:rgb(var(--ink))}
-main{grid-column:3/11;padding-top:96px;padding-bottom:40px;min-width:0}
+main{grid-column:3/11;grid-row:1;padding-top:96px;padding-bottom:40px;min-width:0}
 .mobilebar{display:none}
 h1.hero{font-family:"Cormorant Garamond",Garamond,Georgia,serif;font-weight:500;font-size:clamp(42px,6.4vw,88px);line-height:.98;letter-spacing:-.025em;margin:0}
 .meta{display:grid;grid-template-columns:repeat(8,1fr);column-gap:var(--gut);row-gap:32px;padding:40px 0 48px}
@@ -53,6 +53,7 @@ h1.hero{font-family:"Cormorant Garamond",Garamond,Georgia,serif;font-weight:500;
 .work{align-items:start}
 .proj{display:block}
 .thumb{position:relative;aspect-ratio:1/1;border-radius:4px;overflow:hidden;box-shadow:inset 0 0 0 1px var(--line);display:grid;place-items:center}
+.thumb.ln{border:1px solid rgba(0,0,0,.22)}
 .thumb::after{content:"";position:absolute;inset:0;background:transparent;transition:background .3s}
 .proj:hover .thumb::after{background:var(--ov)}
 .thumb video,.thumb img{display:block;width:100%;height:100%;object-fit:cover;transition:transform .5s cubic-bezier(.2,.7,.2,1)}.proj:hover .thumb img,.proj:hover .thumb video{transform:scale(1.03)}
@@ -110,11 +111,11 @@ a:hover{text-decoration:none}a.name:hover,nav.side a:hover,.meta a:hover,a.i45:h
 </head>
 <body>
 
-<div class="mobilebar"><a href="#top" class="i45">Jaydee DeJesus<span style="display:block">Staff Designer</span></a><nav><a href="#work">Work</a><a href="#about">About me</a><a href="mailto:jaydee.dejesus@gmail.com">Contact</a></nav></div>
+<div class="mobilebar"><a href="#top" class="i45">Jaydee DeJesus<span style="display:block">UX Designer</span></a><nav><a href="mailto:jaydee.dejesus@gmail.com">jaydee.dejesus@gmail.com</a></nav></div>
 <div class="shell" id="top">
 <aside>
-  <a class="name" href="#top">Jaydee DeJesus<span style="display:block">Staff Designer</span></a>
-  <nav class="side"><a href="#work" class="on">Work</a><a href="#about">About me</a><a href="mailto:jaydee.dejesus@gmail.com">Contact</a></nav></aside>
+  <a class="name" href="#top">Jaydee DeJesus<span style="display:block">UX Designer</span></a>
+  </aside>
 <main>
   <section class="rv">
     <h1 class="hero">Crafted with Care<br>Built for Results</h1>
@@ -123,19 +124,19 @@ a:hover{text-decoration:none}a.name:hover,nav.side a:hover,.meta a:hover,a.i45:h
 
   <section id="work" class="work">
     <div class="col">
-      <a class="proj rv" href="case-study-cbcs.html"><div class="thumb" style="background:#D0A8D850"><video muted playsinline preload="metadata" poster="videos/cbcs.jpg" data-loop="3" aria-label="CBCS Comics website walkthrough"><source src="videos/cbcs.mp4" type="video/mp4"></video></div>
+      <a class="proj rv" href="case-study-cbcs.html"><div class="thumb ln" style="background:#D0A8D850"><video muted playsinline preload="metadata" poster="videos/cbcs.jpg" data-loop="2" aria-label="CBCS Comics website walkthrough"><source src="videos/cbcs.mp4" type="video/mp4"></video></div>
         <div class="pcap"><span class="t">CBCS Comics</span></div>
-        <p class="pblurb">A clearer, more trustworthy experience for submitting, tracking and verifying graded comics.</p></a>
-      <a class="proj rv" href="case-study-beckett.html"><div class="thumb" style="background:#7AAEE950"><video muted playsinline preload="metadata" poster="videos/beckett.jpg" data-loop="3" aria-label="Beckett Collectibles website walkthrough"><source src="videos/beckett.mp4" type="video/mp4"></video></div>
+        <p class="pblurb">New Bulk Submission design saved 30 minutes per order. Added 2-6 additional orders per order.</p></a>
+      <a class="proj rv" href="case-study-beckett.html"><div class="thumb ln" style="background:#7AAEE950"><video muted playsinline preload="metadata" poster="videos/beckett.jpg" data-loop="2" aria-label="Beckett Collectibles website walkthrough"><source src="videos/beckett.mp4" type="video/mp4"></video></div>
         <div class="pcap"><span class="t">Beckett Collectibles</span></div>
-        <p class="pblurb">A modern ecommerce redesign built around optimized customer workflows.</p></a>
-      <a class="proj rv" href="case-study-visa.html"><div class="thumb" style="background:#fff"><video muted playsinline preload="metadata" poster="videos/visa.jpg" data-loop="3" aria-label="Visa Super Bowl app walkthrough"><source src="videos/visa.mp4" type="video/mp4"></video></div>
+        <p class="pblurb">New Bulk Submission design saved 25 minutes per order. Added 4-9 additional orders per order.</p></a>
+      <a class="proj rv" href="case-study-visa.html"><div class="thumb ln" style="background:#fff"><video muted playsinline preload="metadata" poster="videos/visa.jpg" data-loop="2" aria-label="Visa Super Bowl app walkthrough"><source src="videos/visa.mp4" type="video/mp4"></video></div>
         <div class="pcap"><span class="t">Visa</span></div>
         <p class="pblurb">Consumer-facing wallets, apps and responsive websites across mobile and web.</p></a>
-      <a class="proj rv" href="case-study-albertsons.html"><div class="thumb" style="background:#fff"><video muted playsinline preload="metadata" poster="videos/albertsons.jpg" data-loop="3" aria-label="Albertsons app walkthrough"><source src="videos/albertsons.mp4" type="video/mp4"></video></div>
+      <a class="proj rv" href="case-study-albertsons.html"><div class="thumb ln" style="background:#fff"><video muted playsinline preload="metadata" poster="videos/albertsons.jpg" data-loop="2" aria-label="Albertsons app walkthrough"><source src="videos/albertsons.mp4" type="video/mp4"></video></div>
         <div class="pcap"><span class="t">Albertsons</span></div>
         <p class="pblurb">Raised the app rating from 3 to 4.5 stars and lifted first-time conversion by over 20%.</p></a>
-      <a class="proj rv" href="case-study-ea.html"><div class="thumb" style="background:#fff"><video muted playsinline preload="metadata" poster="videos/ea.jpg" data-loop="3" aria-label="EA Store campaign pages walkthrough"><source src="videos/ea.mp4" type="video/mp4"></video></div>
+      <a class="proj rv" href="case-study-ea.html"><div class="thumb ln" style="background:#fff"><video muted playsinline preload="metadata" poster="videos/ea.jpg" data-loop="2" aria-label="EA Store campaign pages walkthrough"><source src="videos/ea.mp4" type="video/mp4"></video></div>
         <div class="pcap"><span class="t">Electronic Arts</span></div>
         <p class="pblurb">Clear, engaging player experiences for games and companion apps.</p></a>
       <div class="proj soon rv"><div class="thumb" style="background:#ececec"><svg class="ui" viewBox="0 0 100 100" role="img" aria-label="Medical cross" style="width:34%;background:none;padding:0;box-shadow:none;border-radius:0"><path fill="#8a8a8a" d="M36 6h28a6 6 0 0 1 6 6v22h22a6 6 0 0 1 6 6v20a6 6 0 0 1-6 6H70v22a6 6 0 0 1-6 6H36a6 6 0 0 1-6-6V66H8a6 6 0 0 1-6-6V40a6 6 0 0 1 6-6h22V12a6 6 0 0 1 6-6z"/></svg></div>
@@ -147,6 +148,7 @@ a:hover{text-decoration:none}a.name:hover,nav.side a:hover,.meta a:hover,a.i45:h
     <h2 class="ah">About Me</h2>
     <div class="bio"><p>I’m a Staff-level product designer with 15+ years of experience building across fintech, ecommerce, enterprise security, and AI-powered tools. I specialize in turning complex ambiguity into simple, scalable products that drive measurable business impact.</p>
     <p>My strength lies in cross-functional alignment. I partner early with product, engineering, and business stakeholders, facilitating workshops and bringing clear rationale to the table so teams can build consensus and move quickly.</p><p>Today, I actively integrate AI into my design workflow to accelerate research and rapid iteration, allowing teams to validate more ideas and ship higher-quality work faster.</p></div></section>
+  <section id="contact" class="about rv"><h2 class="ah">Let’s Connect</h2><div class="bio"><p><b>Email:</b> <a class="mail" href="mailto:jaydee.dejesus@gmail.com" style="color:rgb(var(--ink));border-bottom:1px solid rgba(var(--ink),.35)">jaydee.dejesus@gmail.com</a></p></div></section>
 
 </main>
 </div>
